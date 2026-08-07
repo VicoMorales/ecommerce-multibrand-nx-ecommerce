@@ -1,0 +1,13 @@
+{
+  "name": "mifarma-new-checkout-flow",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/mifarma/new-checkout-flow/src",
+  "projectType": "library",
+  "tags": ["scope:mifarma", "type:feature"],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}
+
