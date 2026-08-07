@@ -1,0 +1,42 @@
+{
+  "name": "inkafarma",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/inkafarma/src",
+  "tags": ["scope:inkafarma", "type:app"],
+  "targets": {
+    "build": {
+      "executor": "@angular/build:application",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/inkafarma",
+        "index": "index.html",
+        "browser": "apps/inkafarma/src/main.ts",
+        "tsConfig": "apps/inkafarma/tsconfig.app.json",
+        "inlineStyleLanguage": "css",
+        "styles": ["apps/inkafarma/src/styles.css"],
+        "assets": [],
+        "optimization": false,
+        "sourceMap": true
+      }
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@angular/build:dev-server",
+      "options": {
+        "buildTarget": "inkafarma:build"
+      }
+    },
+    "test": {
+      "executor": "@nx/vitest:test",
+      "options": {
+        "configFile": "apps/inkafarma/vitest.config.mts"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}
+

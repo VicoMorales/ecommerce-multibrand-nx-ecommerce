@@ -1,0 +1,36 @@
+{
+  "name": "max",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/max/src",
+  "tags": ["scope:max", "type:app"],
+  "targets": {
+    "build": {
+      "executor": "@angular/build:application",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/max",
+        "index": "index.html",
+        "browser": "apps/max/src/main.ts",
+        "tsConfig": "apps/max/tsconfig.app.json",
+        "inlineStyleLanguage": "css",
+        "styles": ["apps/max/src/styles.css"],
+        "assets": [],
+        "optimization": false,
+        "sourceMap": true
+      }
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@angular/build:dev-server",
+      "options": {
+        "buildTarget": "max:build"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}
+

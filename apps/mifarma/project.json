@@ -1,0 +1,42 @@
+{
+  "name": "mifarma",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/mifarma/src",
+  "tags": ["scope:mifarma", "type:app"],
+  "targets": {
+    "build": {
+      "executor": "@angular/build:application",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/mifarma",
+        "index": "index.html",
+        "browser": "apps/mifarma/src/main.ts",
+        "tsConfig": "apps/mifarma/tsconfig.app.json",
+        "inlineStyleLanguage": "css",
+        "styles": ["apps/mifarma/src/styles.css"],
+        "assets": [],
+        "optimization": false,
+        "sourceMap": true
+      }
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@angular/build:dev-server",
+      "options": {
+        "buildTarget": "mifarma:build"
+      }
+    },
+    "test": {
+      "executor": "@nx/vitest:test",
+      "options": {
+        "configFile": "apps/mifarma/vitest.config.mts"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}
+
