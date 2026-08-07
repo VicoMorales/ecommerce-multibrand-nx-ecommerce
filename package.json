@@ -1,0 +1,58 @@
+{
+  "name": "ecommerce-multibrand-nx-ecommerce",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "serve:mifarma": "nx serve mifarma",
+    "serve:inkafarma": "nx serve inkafarma",
+    "serve:mia": "nx serve mia",
+    "serve:max": "nx serve max",
+    "build:mifarma": "nx build mifarma",
+    "build:inkafarma": "nx build inkafarma",
+    "build:mia": "nx build mia",
+    "build:max": "nx build max",
+    "test:mifarma": "nx test mifarma",
+    "test:inkafarma": "nx test inkafarma",
+    "test:brand-config": "nx test brand-config",
+    "lint": "nx run-many -t lint",
+    "graph": "nx graph",
+    "affected:test": "nx affected -t test",
+    "affected:build": "nx affected -t build",
+    "refresh:fp-packages": "npm install ../ecommerce-multibrand-nx-core/dist/packages/fp-design-system-vita-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-services-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-core-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-angular-1.3.0.tgz --package-lock=false"
+  },
+  "dependencies": {
+    "@angular/common": "21.2.7",
+    "@angular/compiler": "21.2.7",
+    "@angular/core": "21.2.7",
+    "@angular/platform-browser": "21.2.7",
+    "@fp/design-system-vita": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-design-system-vita-0.0.1.tgz",
+    "@fp/services": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-services-0.0.1.tgz",
+    "@fp/widgets-angular": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-angular-1.3.0.tgz",
+    "@fp/widgets-core": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-core-0.0.1.tgz",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.1"
+  },
+  "devDependencies": {
+    "@angular/build": "21.2.7",
+    "@angular/cli": "21.2.7",
+    "@angular/compiler-cli": "21.2.7",
+    "@nx/angular": "22.4.2",
+    "@nx/eslint": "22.4.2",
+    "@nx/eslint-plugin": "22.4.2",
+    "@nx/js": "22.4.2",
+    "@nx/vitest": "22.4.2",
+    "@nx/web": "22.4.2",
+    "@nx/workspace": "22.4.2",
+    "@types/node": "20.19.9",
+    "angular-eslint": "^21.0.1",
+    "eslint": "^9.8.0",
+    "jsdom": "^27.1.0",
+    "nx": "22.4.2",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.40.0",
+    "vite": "^7.0.0",
+    "vitest": "^4.0.8"
+  }
+}
+
