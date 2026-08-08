@@ -30,5 +30,4 @@ new-checkout-mifarma
 
 ## Politica
 
-El workspace converge a `@fp/widgets-angular@1.3.0`. No se mantienen versiones diferentes permanentes por marca dentro del codigo fuente.
-
+El workspace converge a `@fp/widgets-angular@1.3.x`. No se mantienen versiones diferentes permanentes por marca dentro del codigo fuente.

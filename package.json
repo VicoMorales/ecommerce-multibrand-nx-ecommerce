@@ -18,7 +18,7 @@
     "graph": "nx graph",
     "affected:test": "nx affected -t test",
     "affected:build": "nx affected -t build",
-    "refresh:fp-packages": "npm install ../ecommerce-multibrand-nx-core/dist/packages/fp-design-system-vita-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-services-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-core-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-angular-1.3.0.tgz --package-lock=false"
+    "refresh:fp-packages": "npm install ../ecommerce-multibrand-nx-core/dist/packages/fp-design-system-vita-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-services-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-core-0.0.1.tgz ../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-angular-1.3.1.tgz --package-lock=false"
   },
   "dependencies": {
     "@angular/common": "21.2.7",
@@ -27,7 +27,7 @@
     "@angular/platform-browser": "21.2.7",
     "@fp/design-system-vita": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-design-system-vita-0.0.1.tgz",
     "@fp/services": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-services-0.0.1.tgz",
-    "@fp/widgets-angular": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-angular-1.3.0.tgz",
+    "@fp/widgets-angular": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-angular-1.3.1.tgz",
     "@fp/widgets-core": "file:../ecommerce-multibrand-nx-core/dist/packages/fp-widgets-core-0.0.1.tgz",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
@@ -55,4 +55,3 @@
     "vitest": "^4.0.8"
   }
 }
-
