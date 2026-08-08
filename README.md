@@ -22,6 +22,7 @@ ecommerce-multibrand-nx-ecommerce
   apps/max
   libs/shared/brand-config
   libs/mifarma/new-checkout-flow
+  libs/mifarma/wallet-benefit-checkout
 ```
 
 ## Demo visual
@@ -40,6 +41,9 @@ Checkout
 Total: S/ 100
 Nuevo flujo checkout habilitado
 [Continuar con nuevo flujo]
+Beneficio Mifarma
+Gana S/ 5 en monedero con esta compra
+[Usar beneficio]
 ```
 
 Inkafarma, MIA y Max no configuran el flag:
@@ -89,6 +93,24 @@ Mifarma compone su extension:
   @if (features.newCheckoutFlow) {
     <mf-new-checkout-flow />
   }
+  @if (features.walletBenefitCheckout) {
+    <mf-wallet-benefit-checkout />
+  }
 </fp-checkout>
 ```
 
+## Cuando crear una lib Nx de marca
+
+No se crea una lib por cada cambio pequeno. Se crea una lib Nx cuando la feature necesita ownership claro, tests propios, reglas de importacion o visibilidad en `nx graph`.
+
+```text
+Pequeno y local:
+apps/mifarma/src/app/checkout/...
+
+Feature de marca robusta:
+libs/mifarma/new-checkout-flow
+libs/mifarma/wallet-benefit-checkout
+
+Feature reusable entre marcas:
+libs/shared/checkout-benefits
+```

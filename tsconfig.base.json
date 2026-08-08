@@ -17,7 +17,8 @@
     "paths": {
       "@demo/brand-config": ["libs/shared/brand-config/src/index.ts"],
       "@demo/brand-config/model": ["libs/shared/brand-config/src/lib/brand-features.model.ts"],
-      "@demo/mifarma/new-checkout-flow": ["libs/mifarma/new-checkout-flow/src/index.ts"]
+      "@demo/mifarma/new-checkout-flow": ["libs/mifarma/new-checkout-flow/src/index.ts"],
+      "@demo/mifarma/wallet-benefit-checkout": ["libs/mifarma/wallet-benefit-checkout/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

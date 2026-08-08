@@ -18,6 +18,10 @@ export default defineConfig({
         find: '@demo/mifarma/new-checkout-flow',
         replacement: resolve(process.cwd(), 'libs/mifarma/new-checkout-flow/src/index.ts'),
       },
+      {
+        find: '@demo/mifarma/wallet-benefit-checkout',
+        replacement: resolve(process.cwd(), 'libs/mifarma/wallet-benefit-checkout/src/index.ts'),
+      },
     ],
   },
   test: {

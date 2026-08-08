@@ -25,6 +25,7 @@ La direccion correcta es:
 ```text
 Mifarma -> @fp/widgets-angular
 Mifarma -> libs/mifarma/new-checkout-flow
+Mifarma -> libs/mifarma/wallet-benefit-checkout
 ```
 
 La direccion prohibida es:
@@ -40,12 +41,30 @@ El contrato compartido vive en `libs/shared/brand-config`:
 ```ts
 interface BrandFeatures {
   newCheckoutFlow: boolean;
+  walletBenefitCheckout: boolean;
 }
 ```
 
-El default global es `false`. Solo Mifarma hace override con `provideBrandFeatures({ newCheckoutFlow: true })`.
+El default global de cada capacidad es `false`. Solo Mifarma hace override:
+
+```ts
+provideBrandFeatures({
+  newCheckoutFlow: true,
+  walletBenefitCheckout: true,
+});
+```
+
+## Granularidad de proyectos Nx
+
+Crear una lib Nx de marca no significa versionar el producto por marca. Significa darle ownership y limites arquitectonicos a una capacidad que puede crecer.
+
+```text
+apps/mifarma/src/app/...                 cambio pequeno y local
+libs/mifarma/new-checkout-flow           feature de marca con ownership
+libs/mifarma/wallet-benefit-checkout     otra capacidad de marca aislada
+libs/shared/checkout-benefits            capacidad reusable entre marcas
+```
 
 ## Nx graph
 
 Como core y ecommerce son repos separados, `nx graph` en ecommerce muestra las apps y librerias del repo consumidor. Los paquetes `@fp/*` se ven como dependencias externas, no como nodos internos del grafo.
-

@@ -1,0 +1,13 @@
+{
+  "name": "mifarma-wallet-benefit-checkout",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/mifarma/wallet-benefit-checkout/src",
+  "projectType": "library",
+  "tags": ["scope:mifarma", "type:feature"],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}
+

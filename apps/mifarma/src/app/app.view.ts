@@ -5,7 +5,9 @@ export const MIFARMA_APP_TEMPLATE = `
       @if (features.newCheckoutFlow) {
         <mf-new-checkout-flow />
       }
+      @if (features.walletBenefitCheckout) {
+        <mf-wallet-benefit-checkout />
+      }
     </fp-checkout>
   </main>
 `;
-

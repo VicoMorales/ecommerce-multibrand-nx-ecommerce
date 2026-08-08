@@ -2,7 +2,7 @@
 
 ## Cambio en libreria de Mifarma
 
-Si cambia `libs/mifarma/new-checkout-flow`:
+Si cambia `libs/mifarma/new-checkout-flow` o `libs/mifarma/wallet-benefit-checkout`:
 
 ```text
 Unit tests:        mifarma
@@ -23,4 +23,3 @@ Deployment:         Mifarma
 ```
 
 No se hace E2E completo de todas las marcas solo por un cambio compatible. Si el contrato se rompe, ahi si corresponde validacion transversal completa.
-

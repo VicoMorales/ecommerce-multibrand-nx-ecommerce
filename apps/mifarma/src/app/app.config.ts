@@ -6,7 +6,7 @@ export const appConfig: ApplicationConfig = {
     provideBrowserGlobalErrorListeners(),
     provideBrandFeatures({
       newCheckoutFlow: true,
+      walletBenefitCheckout: true,
     }),
   ],
 };
-
